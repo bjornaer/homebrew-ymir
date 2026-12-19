@@ -6,5 +6,6 @@ Official Homebrew tap for Ymir programming language.
 
 ```bash
 brew tap bjornaer/ymir
+brew trust --formula bjornaer/ymir/ymir
 brew install ymir
 ```
